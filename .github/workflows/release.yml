@@ -31,7 +31,7 @@ jobs:
       tag: ${{ steps.calc.outputs.tag }}
       major_minor: ${{ steps.calc.outputs.major_minor }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0          # need full history + tags to count releases
 
@@ -75,7 +75,7 @@ jobs:
     needs: version
     if: needs.version.outputs.skip != 'true'
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
